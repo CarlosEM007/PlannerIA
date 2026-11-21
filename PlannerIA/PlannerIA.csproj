@@ -16,6 +16,13 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <UseWPF>true</UseWPF>
+    <!-- Ícone do executável (Explorer, atalhos); o mesmo logo da barra lateral -->
+    <ApplicationIcon>Recursos\PlannerIA.ico</ApplicationIcon>
   </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Ícone da janela (barra de tarefas, Alt+Tab) -->
+    <Resource Include="Recursos\PlannerIA.ico" />
+  </ItemGroup>
 
 </Project>
